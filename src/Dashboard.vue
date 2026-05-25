@@ -529,7 +529,7 @@ export default {
 }
 
 .chart-container {
-  height: 300px; /* Tentukan tinggi chart */
+  height: 300px;
   position: relative;
 }
 
